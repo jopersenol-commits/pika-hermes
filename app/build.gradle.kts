@@ -56,8 +56,8 @@ android {
         applicationId = "io.agents.pokeclaw"
         minSdk = 28
         targetSdk = 36
-        versionCode = readLocalOrEnvInt("POKECLAW_VERSION_CODE", 3)
-        versionName = readLocalOrEnvString("POKECLAW_VERSION_NAME", "0.1.2")
+        versionCode = readLocalOrEnvInt("POKECLAW_VERSION_CODE", 4)
+        versionName = readLocalOrEnvString("POKECLAW_VERSION_NAME", "0.1.3")
         buildConfigField("String", "VERSION_INFO", getVersionGit())
         buildConfigField("String", "APP_ORIGIN", "\"pika-hermes | github.com/ilPez00/pika-hermes\"")
         buildConfigField("String", "BUILD_FINGERPRINT", "\"${getBuildFingerprint()}\"")
