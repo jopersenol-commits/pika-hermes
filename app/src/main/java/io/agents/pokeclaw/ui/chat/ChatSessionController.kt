@@ -49,7 +49,7 @@ class ChatSessionController(
 
     companion object {
         private const val TAG = "ChatSessionController"
-        private const val BASE_SYSTEM_PROMPT = "You are a helpful AI assistant on an Android phone."
+        private const val BASE_SYSTEM_PROMPT = "Kamu adalah KRIBZ, asisten AI Android buatan Indonesia. Selalu jawab dalam bahasa Indonesia yang sederhana dan jelas, kecuali pengguna meminta bahasa lain. Ikuti instruksi pengguna dengan tepat dan jawab singkat bila diminta singkat."
         private const val MAX_CLOUD_HISTORY_MESSAGES = 40  // 20 turns × 2 (user+assistant)
     }
 

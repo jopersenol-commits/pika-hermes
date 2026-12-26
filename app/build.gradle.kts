@@ -8,7 +8,7 @@ import java.util.Properties
 
 plugins {
     alias(libs.plugins.android.application)
-    id("org.jetbrains.kotlin.plugin.compose") version "2.1.21"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.4.10"
 }
 
 fun readLocalOrEnvString(key: String, defaultValue: String = ""): String {
@@ -56,8 +56,8 @@ android {
         applicationId = "io.agents.pokeclaw"
         minSdk = 28
         targetSdk = 36
-        versionCode = readLocalOrEnvInt("POKECLAW_VERSION_CODE", 1)
-        versionName = readLocalOrEnvString("POKECLAW_VERSION_NAME", "0.1.0")
+        versionCode = readLocalOrEnvInt("POKECLAW_VERSION_CODE", 2)
+        versionName = readLocalOrEnvString("POKECLAW_VERSION_NAME", "0.1.1")
         buildConfigField("String", "VERSION_INFO", getVersionGit())
         buildConfigField("String", "APP_ORIGIN", "\"pika-hermes | github.com/ilPez00/pika-hermes\"")
         buildConfigField("String", "BUILD_FINGERPRINT", "\"${getBuildFingerprint()}\"")
@@ -178,7 +178,7 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-tooling")
 
     // LiteRT-LM on-device LLM inference (Google AI Edge)
-    implementation("com.google.ai.edge.litertlm:litertlm-android:0.10.0")
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.21.0")
 
     // ZXing 二维码/条形码扫描
     implementation(libs.zxing)
